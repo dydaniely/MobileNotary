@@ -1,0 +1,6 @@
+  /* Brand colors and global refinements */
+  :root {
+    --notary-navy: #1f4e79;
+    --notary-green: #4c956c;
+    --notary-gold: #c9a227;
+  }
